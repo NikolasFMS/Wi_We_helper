@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "Wits & Wagers — Оффлайн Викторина",
+  "name": "Wits & Wagers",
   "short_name": "Wits&Wagers",
-  "description": "Автономная мобильная викторина со ставками для компании без интернета.",
+  "description": "Мобильный помощник для игры Wits & Wagers.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
